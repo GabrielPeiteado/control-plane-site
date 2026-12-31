@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>control-plane · Varias sesiones de Claude Code, una sola orquestadora</title>
+<meta name="description" content="Contale el objetivo. Ella arma los prompts, vos los aprobás y los workers trabajan en paralelo.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="control-plane">
+<meta property="og:description" content="Varias sesiones de Claude Code. Una sola orquestadora.">
+<meta property="og:image" content="https://gabrielpeiteado.github.io/control-plane-site/media/resultados.png">
+<link rel="icon" href="favicon.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d1117;color:#e6edf3;font:17px/1.55 "Segoe UI",system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:56px 24px 32px}
+header{text-align:center}
+h1{font-size:clamp(36px,7vw,60px);line-height:1.05;margin:0 0 12px}
+header h2{font-size:clamp(20px,3.4vw,28px);font-weight:600;margin:0 0 10px;text-wrap:balance}
+p{color:#a9b4c0;margin:0 0 14px}
+nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:26px 0 34px}
+nav a{padding:11px 20px;border-radius:9px;border:1px solid #3d4752;color:#e6edf3;text-decoration:none}
+nav a:first-child{background:#e6edf3;color:#0d1117;font-weight:600}
+a{color:#6cabff}a:focus-visible{outline:3px solid #6cabff;outline-offset:3px}
+img{display:block;width:100%;height:auto;border-radius:12px}
+small{display:block;color:#8b949e;font-size:14px;margin-top:12px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:40px 28px;margin:64px 0}
+.g h3{font-size:21px;margin:16px 0 4px}
+.q{max-width:720px;margin:0 auto 56px}.q h2{font-size:28px;margin:0 0 12px}
+footer{border-top:1px solid #30363d;padding:22px;text-align:center;color:#8b949e;font-size:14px}
+@media(max-width:680px){main{padding:36px 16px 16px}.g{grid-template-columns:1fr;margin:44px 0}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>control-plane</h1>
+<h2>Varias sesiones de Claude Code. Una sola orquestadora.</h2>
+<p>Contale el objetivo. Ella arma los prompts, vos los aprobás y los workers trabajan en paralelo.</p>
+<nav>
+<a href="https://github.com/camilo-liotta/control-plane#instalación-y-uso-diario">Instalar</a>
+<a href="https://github.com/camilo-liotta/control-plane">Ver en GitHub</a>
+<a href="https://github.com/camilo-liotta/control-plane/releases">Releases</a>
+</nav>
+<img src="media/demo.gif" alt="Demo: el usuario escribe un objetivo, la orquestadora propone cuatro prompts, los workers trabajan en paralelo en el mapa, uno hace una pregunta y los resultados vuelven a la orquestadora">
+<small>La app real con un proyecto de ejemplo y sesiones simuladas. Funciona en Linux, macOS y Windows.</small>
+</header>
+<section class="g">
+<article><img src="media/propuesta.png" alt="Propuesta de la orquestadora con los botones Enviar, Editar y Descartar"><h3>Nada sale sin tu OK</h3><p>Cada prompt llega como una propuesta: la enviás, la editás o la descartás. Solo salen solas si activás el modo AFK.</p></article>
+<article><img src="media/subagentes.png" alt="Tres subagentes trabajando dentro de una sesión"><h3>Mirá qué hace cada uno</h3><p>Los subagentes de cada sesión, en vivo: en qué andan y cuánto llevan gastado.</p></article>
+<article><img src="media/equipo.png" alt="Ajustes del equipo de la orquestadora y sus especialistas"><h3>Un equipo que revisa el código</h3><p>Sumá judges, red team y especialistas por área. Lo elegís en cada proyecto.</p></article>
+<article><img src="media/resultados.png" alt="Tablero con la orquestadora revisando un resultado"><h3>Los resultados vuelven solos</h3><p>Cuando un worker termina, la orquestadora lo revisa y propone cómo seguir.</p></article>
+</section>
+<section class="q">
+<h2>Qué es</h2>
+<p>Un dashboard local para trabajar con varias sesiones de Claude Code en paralelo sobre un mismo repo. La sesión orquestadora tiene el panorama general y arma los prompts; las sesiones worker trabajan solas y reportan al terminar.</p>
+<p>No reinventa nada: cada sesión es el <code>claude</code> que ya tenés instalado, con tu login. El dashboard le da una UI y un poco de estructura.</p>
+</section>
+</main>
+<footer>Código abierto con licencia MIT · <a href="https://github.com/camilo-liotta/control-plane">camilo-liotta/control-plane</a></footer>
+</body>
+</html>
